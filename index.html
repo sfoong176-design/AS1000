@@ -4,8 +4,104 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title id="page-title">역삼동 싱크대막힘·하수구막힘·배관뚫음 24시 긴급출장 | 010-7714-3650</title>
-  <meta id="meta-desc" name="description" content="역삼동 싱크대막힘, 하수구막힘, 배수관 뚫음, 변기·소변기 역류 24시 긴급출장. 아파트·원룸·반지하·식당 내시경 및 고압세척 010-7714-3650" />
-  <link rel="stylesheet" href="style.css" />
+  <meta id="meta-desc" name="description" content="역삼동 싱크대막힘, 하수구막힘, 배수관 뚫음, 변기·소변기 역류 24시 긴급출장. 010-7714-3650" />
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --text: #141923;
+      --muted: #5a6577;
+      --line: #dce3ec;
+      --accent: #0f52ba;
+      --accent-dark: #0a3b87;
+      --danger: #c62828;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "Noto Sans KR", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, 92vw); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 12px; padding: 12px 0;
+    }
+    .brand { display: flex; align-items: center; gap: 8px; font-size: 16px; }
+    .badge {
+      background: var(--danger); color: #fff; font-size: 12px;
+      font-weight: 700; padding: 3px 8px; border-radius: 999px;
+    }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    select, input[type="search"] {
+      height: 38px; padding: 0 12px; border: 1px solid var(--line);
+      border-radius: 8px; background: #fff; color: var(--text); font-size: 14px;
+    }
+    .btn-call, .btn-primary, .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center;
+      height: 38px; padding: 0 16px; border-radius: 8px;
+      font-weight: 700; font-size: 14px; cursor: pointer; border: 0;
+    }
+    .btn-call, .btn-primary { background: var(--accent); color: #fff; }
+    .btn-call:hover, .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary { background: #e9eff7; color: var(--text); }
+    main { padding: 24px 0 88px; display: grid; gap: 18px; }
+    .hero {
+      background: linear-gradient(135deg, #0f294a 0%, #15457c 100%);
+      color: #fff; padding: 32px 28px; border-radius: 16px;
+    }
+    .eyebrow { margin: 0 0 8px; font-size: 13px; opacity: 0.85; }
+    .hero h1 { margin: 0 0 12px; font-size: clamp(24px, 4vw, 36px); line-height: 1.25; }
+    .lead { margin: 0 0 20px; color: rgba(255, 255, 255, 0.92); max-width: 760px; }
+    .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .copy-status { font-size: 13px; color: #ffe082; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 14px; padding: 20px;
+    }
+    .card h2, .card h3 { margin: 0 0 12px; }
+    .search-row input { width: 100%; height: 44px; }
+    .search-results { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .result-chip {
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line);
+      background: #f8fafd; font-size: 13px; cursor: pointer;
+    }
+    .result-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .tag-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag-list li {
+      font-size: 12.5px; padding: 5px 9px; border-radius: 6px;
+      background: #f1f5fa; color: #243044;
+    }
+    .no-copy { user-select: none; -webkit-user-select: none; }
+    .faq-list { display: grid; gap: 10px; }
+    .faq-item {
+      border: 1px solid var(--line); border-radius: 10px;
+      padding: 12px 14px; background: #fbfcfe;
+    }
+    .faq-item strong { display: block; margin-bottom: 4px; }
+    .neighbor-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .neighbor-btn {
+      padding: 7px 12px; border-radius: 8px; border: 1px solid var(--line);
+      background: #fff; font-size: 13px; cursor: pointer;
+    }
+    .neighbor-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .footer { border-top: 1px solid var(--line); background: #fff; padding: 20px 0 84px; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 14px; }
+    .muted { color: var(--muted); }
+    .sticky-call {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      background: var(--danger); padding: 10px 14px; text-align: center;
+    }
+    .sticky-call a { color: #fff; font-weight: 800; font-size: 15px; display: block; }
+    @media (max-width: 820px) { .grid-3 { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -27,10 +123,7 @@
     <section class="hero">
       <p class="eyebrow" id="hero-breadcrumb">서울특별시 강남구 역삼동</p>
       <h1 id="hero-h1">역삼동 싱크대막힘·하수구막힘·배관뚫음</h1>
-      <p class="lead" id="hero-lead">
-        아파트·오피스텔·빌라·원룸·반지하부터 식당·카페·빌딩 상가 배관까지 현장 대응합니다.
-        싱크대 물안내려감, 하수구 역류, 배수관 뚫음, 변기·소변기 막힘을 내시경검사 및 고압세척으로 해결합니다.
-      </p>
+      <p class="lead" id="hero-lead"></p>
       <div class="cta-row">
         <a class="btn-primary" href="tel:010-7714-3650">긴급전화 010-7714-3650</a>
         <button class="btn-secondary" id="copy-phone-btn" type="button">번호 복사</button>
@@ -77,7 +170,7 @@
       <div>
         <strong id="footer-dong">역삼동</strong> 긴급출장 · 대표전화 <a href="tel:010-7714-3650">010-7714-3650</a>
       </div>
-      <div class="muted">서울·경기 권역별 허브 구조 · GitHub Pages 호환</div>
+      <div class="muted">서울·경기 권역별 허브 구조 · GitHub Pages 단일파일</div>
     </div>
   </footer>
 
@@ -85,7 +178,178 @@
     <a href="tel:010-7714-3650">📞 <span id="sticky-dong">역삼동</span> 긴급출장 010-7714-3650</a>
   </div>
 
-  <script src="regions.js"></script>
-  <script src="app.js"></script>
+  <script>
+    (function () {
+      const PHONE = "010-7714-3650";
+
+      const REGION_DATA = {
+        "서울특별시": {
+          "강남구": ["역삼동", "삼성동", "논현동", "청담동", "대치동", "도곡동", "개포동", "신사동", "압구정동", "세곡동", "수서동", "일원동"],
+          "서초구": ["서초동", "반포동", "잠원동", "방배동", "양재동", "내곡동"],
+          "송파구": ["잠실동", "신천동", "가락동", "문정동", "방이동", "석촌동", "삼전동", "송파동", "장지동", "거여동"],
+          "관악구": ["신림동", "봉천동", "남현동"],
+          "강서구": ["화곡동", "마곡동", "등촌동", "가양동", "발산동", "공항동", "방화동"],
+          "마포구": ["서교동", "합정동", "망원동", "연남동", "공덕동", "도화동", "상암동"],
+          "영등포구": ["여의도동", "영등포동", "당산동", "문래동", "신길동", "대림동"],
+          "구로구": ["구로동", "가리봉동", "고척동", "개봉동", "오류동", "신도림동"]
+        },
+        "경기도": {
+          "화성시": ["동탄동", "병점동", "향남읍", "봉담읍", "남양읍", "반월동", "기산동", "오산동", "청계동"],
+          "수원시 영통구": ["영통동", "매탄동", "원천동", "이의동", "망포동", "하동"],
+          "성남시 분당구": ["정자동", "서현동", "수내동", "야탑동", "판교동", "이매동", "삼평동"],
+          "용인시 기흥구": ["구갈동", "보정동", "기흥동", "동백동", "상갈동", "영덕동"],
+          "고양시 덕양구": ["행신동", "화정동", "원흥동", "삼송동", "토당동"],
+          "부천시": ["중동", "상동", "심곡동", "원미동", "소사동", "오정동"],
+          "안양시 동안구": ["평촌동", "관양동", "비산동", "호계동"]
+        }
+      };
+
+      const sidoSelect = document.getElementById("sido-select");
+      const guSelect = document.getElementById("gu-select");
+      const dongSelect = document.getElementById("dong-select");
+      const searchInput = document.getElementById("dong-search");
+      const searchResults = document.getElementById("search-results");
+
+      const state = { sido: "서울특별시", gu: "강남구", dong: "역삼동" };
+
+      const ALL_DONGS = [];
+      Object.entries(REGION_DATA).forEach(([sido, gus]) => {
+        Object.entries(gus).forEach(([gu, dongs]) => {
+          dongs.forEach((dong) => ALL_DONGS.push({ sido, gu, dong }));
+        });
+      });
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&").replace(/</g, "<")
+          .replace(/>/g, ">").replace(/"/g, """);
+      }
+      function escapeAttr(str) { return escapeHtml(str).replace(/'/g, "'"); }
+
+      function populateSido() {
+        sidoSelect.innerHTML = Object.keys(REGION_DATA)
+          .map((s) => `<option value="${escapeAttr(s)}">${escapeHtml(s)}</option>`).join("");
+        sidoSelect.value = state.sido;
+      }
+      function populateGu() {
+        const gus = Object.keys(REGION_DATA[state.sido] || {});
+        if (!gus.includes(state.gu)) state.gu = gus[0] || "";
+        guSelect.innerHTML = gus.map((g) => `<option value="${escapeAttr(g)}">${escapeHtml(g)}</option>`).join("");
+        guSelect.value = state.gu;
+      }
+      function populateDong() {
+        const dongs = REGION_DATA[state.sido]?.[state.gu] || [];
+        if (!dongs.includes(state.dong)) state.dong = dongs[0] || "";
+        dongSelect.innerHTML = dongs.map((d) => `<option value="${escapeAttr(d)}">${escapeHtml(d)}</option>`).join("");
+        dongSelect.value = state.dong;
+      }
+      function renderTags(id, items) {
+        document.getElementById(id).innerHTML = items.map((t) => `<li>${escapeHtml(state.dong + t)}</li>`).join("");
+      }
+
+      function renderPage() {
+        const { sido, gu, dong } = state;
+        document.title = `${dong} 싱크대막힘·하수구막힘·배관뚫음 24시 긴급출장 | ${PHONE}`;
+        document.getElementById("meta-desc").setAttribute(
+          "content", `${sido} ${gu} ${dong} 싱크대막힘, 하수구막힘, 배수관 뚫음, 변기·소변기 역류 24시 긴급출장 ${PHONE}`
+        );
+        document.getElementById("brand-dong").textContent = dong;
+        document.getElementById("hero-breadcrumb").textContent = `${sido} ${gu} ${dong}`;
+        document.getElementById("hero-h1").textContent = `${dong} 싱크대막힘·하수구막힘·배관뚫음`;
+        document.getElementById("hero-lead").textContent =
+          `${dong} 아파트·오피스텔·빌라·원룸·반지하부터 식당·카페·빌딩 상가 배관까지 현장 대응합니다. ` +
+          `싱크대 물안내려감, 하수구 역류, 배수관 뚫음, 변기·소변기 막힘을 내시경검사 및 고압세척으로 해결합니다.`;
+        document.getElementById("footer-dong").textContent = dong;
+        document.getElementById("sticky-dong").textContent = dong;
+        document.getElementById("faq-title").textContent = `${dong} 현장 FAQ`;
+        document.getElementById("neighbor-title").textContent = `${gu} 인접 동네 바로가기`;
+
+        renderTags("tags-kitchen", [
+          "싱크대막힘", "싱크대뚫는곳", "싱크대역류", "싱크대물안내려감",
+          "하수구막힘", "하수구뚫는곳", "하수구역류", "식당싱크대고압세척",
+          "그리스트랩청소", "배수구청소", "냄새제거", "트랩설치"
+        ]);
+        renderTags("tags-bath", [
+          "변기막힘", "변기뚫는곳", "변기역류", "변기수리",
+          "소변기막힘", "소변기요석제거", "화장실하수구막힘", "욕실바닥역류",
+          "세면대막힘", "팝업교체", "악취제거", "1층변기역류"
+        ]);
+        renderTags("tags-pipe", [
+          "배관막힘", "배관뚫음", "배관고압세척", "배관내시경",
+          "횡주관청소", "공용배관막힘", "베란다하수구막힘", "세탁실역류",
+          "우수관막힘", "옥상배수구막힘", "24시긴급출장", "야간출장"
+        ]);
+
+        document.getElementById("faq-list").innerHTML = [
+          [`${dong} 싱크대·하수구 물이 천천히 빠질 때 바로 부르나요?`, `기름슬러지나 공용배관 구간이 막히기 전 단계일 수 있습니다. ${PHONE}으로 증상을 알려주세요.`],
+          [`${dong} 상가·식당·반지하 역류도 당일 점검이 되나요?`, `내시경검사 및 고압세척 장비가 필요한 현장도 ${dong} 권역 기준으로 순차 출장합니다.`],
+          [`변기·소변기 막힘이나 부속 누수도 같이 보나요?`, `이물질 막힘 뚫음과 함께 트랩·부속 점검 및 냄새 차단 작업을 진행합니다.`]
+        ].map(([q, a]) => `<div class="faq-item"><strong>${escapeHtml(q)}</strong><span>${escapeHtml(a)}</span></div>`).join("");
+
+        const neighbors = REGION_DATA[sido]?.[gu] || [];
+        const neighborEl = document.getElementById("neighbor-links");
+        neighborEl.innerHTML = neighbors.map((d) =>
+          `<button type="button" class="neighbor-btn ${d === dong ? "active" : ""}" data-dong="${escapeAttr(d)}">${escapeHtml(d)}</button>`
+        ).join("");
+        neighborEl.querySelectorAll(".neighbor-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.dong = btn.dataset.dong;
+            dongSelect.value = state.dong;
+            syncUrlHash();
+            renderPage();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        });
+      }
+
+      function syncUrlHash() {
+        history.replaceState(null, "", `#${new URLSearchParams(state).toString()}`);
+      }
+      function loadFromHash() {
+        const raw = window.location.hash.replace(/^#/, "");
+        if (!raw) return;
+        const p = new URLSearchParams(raw);
+        const s = p.get("sido"), g = p.get("gu"), d = p.get("dong");
+        if (s && REGION_DATA[s]) state.sido = s;
+        if (g && REGION_DATA[state.sido]?.[g]) state.gu = g;
+        if (d && REGION_DATA[state.sido]?.[state.gu]?.includes(d)) state.dong = d;
+      }
+
+      sidoSelect.addEventListener("change", () => { state.sido = sidoSelect.value; populateGu(); populateDong(); syncUrlHash(); renderPage(); });
+      guSelect.addEventListener("change", () => { state.gu = guSelect.value; populateDong(); syncUrlHash(); renderPage(); });
+      dongSelect.addEventListener("change", () => { state.dong = dongSelect.value; syncUrlHash(); renderPage(); });
+
+      searchInput.addEventListener("input", () => {
+        const q = searchInput.value.trim();
+        if (!q) { searchResults.hidden = true; searchResults.innerHTML = ""; return; }
+        const matches = ALL_DONGS.filter((x) => x.dong.includes(q) || x.gu.includes(q) || x.sido.includes(q)).slice(0, 20);
+        searchResults.hidden = false;
+        if (!matches.length) { searchResults.innerHTML = `<span class="muted">일치하는 동이 없습니다.</span>`; return; }
+        searchResults.innerHTML = matches.map((m, i) =>
+          `<button type="button" class="result-chip" data-idx="${i}">${escapeHtml(m.gu)} ${escapeHtml(m.dong)}</button>`
+        ).join("");
+        searchResults.querySelectorAll(".result-chip").forEach((chip) => {
+          chip.addEventListener("click", () => {
+            const picked = matches[Number(chip.dataset.idx)];
+            if (!picked) return;
+            Object.assign(state, picked);
+            populateSido(); populateGu(); populateDong();
+            syncUrlHash(); renderPage();
+            searchResults.hidden = true; searchInput.value = "";
+          });
+        });
+      });
+
+      document.getElementById("copy-phone-btn").addEventListener("click", async () => {
+        const status = document.getElementById("copy-status");
+        try { await navigator.clipboard.writeText(PHONE); status.textContent = `${PHONE} 복사됨`; }
+        catch (_) { status.textContent = PHONE; }
+      });
+
+      loadFromHash();
+      populateSido(); populateGu(); populateDong();
+      renderPage();
+    })();
+  </script>
 </body>
 </html>
